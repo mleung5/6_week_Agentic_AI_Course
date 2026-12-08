@@ -31,3 +31,6 @@ ENV/
 # Ubuntu / Linux hidden trash files
 .Trash-*
 
+
+*.egg-info/
+.crash_test_model_calls
