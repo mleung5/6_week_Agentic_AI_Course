@@ -48,6 +48,6 @@ def lookup_knowledge_tool(
     return results
 
 if __name__ == "__main__":
-    # we now try the streamable HTTP method for MCP client/server to communicate
+    # we now start the streamable HTTP method for MCP client/server to communicate
     print("\n[Server] Starting HTTP transport. Listening to traffic of server port 8000  ...", file=sys.stderr)
     mcp.run(transport="streamable-http")

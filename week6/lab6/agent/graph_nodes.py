@@ -162,6 +162,9 @@ async def tool_execution_node(state: AgentState) -> dict:
         }
 
     async def _call():
+        # connecting to the server
+        # "url" matches the service_name/container_port as defined in "docker-compose.yml"
+        # "transport" matches the mcp.run(transport="streamable-http") as defined in "mcp_server.py"
         client = MultiServerMCPClient({
             "kb": {"url": "http://mcp_server:8000/mcp", "transport": "streamable_http"}
         })
