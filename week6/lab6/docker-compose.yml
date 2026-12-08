@@ -1,0 +1,62 @@
+services: 
+  ollama: 
+    image: ollama/ollama:latest 
+    container_name: week6-ollama 
+    ports: 
+      - "11434:11434" 
+    networks:
+      - lab6_network
+    volumes: 
+      - ollama_models:/root/.ollama 
+    restart: unless-stopped 
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ollama-init:
+    image: ollama/ollama:latest
+    container_name: week6-ollama-init
+    depends_on:
+      ollama:
+        condition: service_healthy
+    networks:
+      - lab6_network
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["/bin/sh", "-c"]
+    command: 
+      - |
+        ollama pull qwen3:8b
+    restart: "no"
+
+  devcontainer: 
+    build: 
+      context: . 
+      dockerfile: Dockerfile 
+    container_name: week6-dev 
+    volumes: 
+      - .:/workspaces/agentic-week6:cached 
+    command: sleep infinity 
+    depends_on: 
+      - ollama 
+      - mcp_server
+    networks:
+      - lab6_network
+
+  mcp_server:
+    build:
+      context: .
+      dockerfile: Dockerfile.mcp
+    container_name: week6-mcp
+    ports:
+      - "8000:8000"
+    networks:
+      - lab6_network
+
+networks:
+  lab6_network:
+
+volumes: 
+  ollama_models:

@@ -1,0 +1,16 @@
+FROM python:3.11-slim
+
+# Set the working directory
+WORKDIR /app
+
+# Copy the dependency manifest and install
+COPY pyproject.toml ./
+RUN pip install --no-cache-dir -e . || true
+
+# Copy the MCP server and shared schemas into the container
+# (We don't mount these from the host in production; we bake them in)
+COPY mcp_server/ ./mcp_server/
+COPY shared/ ./shared/
+
+# Run the server
+CMD ["python", "-m", "mcp_server.mcp_server"]

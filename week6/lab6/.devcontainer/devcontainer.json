@@ -1,0 +1,8 @@
+{
+  "name": "agentic-week6",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "devcontainer",
+  "workspaceFolder": "/workspaces/agentic-week6",
+  "postCreateCommand": "pip install -e .",
+  "remoteUser": "vscode"
+}

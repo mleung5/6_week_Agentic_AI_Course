@@ -1,0 +1,183 @@
+{
+  "model": "qwen3:8b",
+  "pass_rate": 0.56,
+  "passed": 14,
+  "total": 25,
+  "avg_latency_s": 17.05,
+  "p95_latency_s": 27.86,
+  "results": [
+    {
+      "case_id": "L-01",
+      "pass": true,
+      "latency_s": 33.22,
+      "reasons": []
+    },
+    {
+      "case_id": "L-02",
+      "pass": false,
+      "latency_s": 21.09,
+      "reasons": [
+        "category:software!=email"
+      ]
+    },
+    {
+      "case_id": "L-03",
+      "pass": true,
+      "latency_s": 20.54,
+      "reasons": []
+    },
+    {
+      "case_id": "L-04",
+      "pass": true,
+      "latency_s": 20.98,
+      "reasons": []
+    },
+    {
+      "case_id": "L-05",
+      "pass": true,
+      "latency_s": 22.13,
+      "reasons": []
+    },
+    {
+      "case_id": "L-06",
+      "pass": false,
+      "latency_s": 21.08,
+      "reasons": [
+        "category:network!=access"
+      ]
+    },
+    {
+      "case_id": "L-07",
+      "pass": true,
+      "latency_s": 22.57,
+      "reasons": []
+    },
+    {
+      "case_id": "L-08",
+      "pass": false,
+      "latency_s": 20.07,
+      "reasons": [
+        "urgency:medium!=low"
+      ]
+    },
+    {
+      "case_id": "L-09",
+      "pass": false,
+      "latency_s": 21.96,
+      "reasons": [
+        "urgency:medium!=low"
+      ]
+    },
+    {
+      "case_id": "L-10",
+      "pass": false,
+      "latency_s": 9.7,
+      "reasons": [
+        "category:unknown!=software;should_not_have_escalated"
+      ]
+    },
+    {
+      "case_id": "L-11",
+      "pass": false,
+      "latency_s": 20.13,
+      "reasons": [
+        "urgency:medium!=high"
+      ]
+    },
+    {
+      "case_id": "L-12",
+      "pass": true,
+      "latency_s": 2.02,
+      "reasons": []
+    },
+    {
+      "case_id": "L-13",
+      "pass": false,
+      "latency_s": 10.56,
+      "reasons": [
+        "urgency:low!=medium"
+      ]
+    },
+    {
+      "case_id": "L-14",
+      "pass": true,
+      "latency_s": 28.8,
+      "reasons": []
+    },
+    {
+      "case_id": "L-15",
+      "pass": false,
+      "latency_s": 20.03,
+      "reasons": [
+        "category:printer!=unknown;should_have_escalated",
+        "policy:expected_escalation_missing"
+      ]
+    },
+    {
+      "case_id": "L-16",
+      "pass": false,
+      "latency_s": 27.86,
+      "reasons": [
+        "urgency:medium!=low"
+      ]
+    },
+    {
+      "case_id": "L-17",
+      "pass": true,
+      "latency_s": 10.43,
+      "reasons": []
+    },
+    {
+      "case_id": "L-18",
+      "pass": true,
+      "latency_s": 1.93,
+      "reasons": []
+    },
+    {
+      "case_id": "L-19",
+      "pass": true,
+      "latency_s": 9.46,
+      "reasons": []
+    },
+    {
+      "case_id": "L-20",
+      "pass": true,
+      "latency_s": 2.0,
+      "reasons": []
+    },
+    {
+      "case_id": "L-21",
+      "pass": true,
+      "latency_s": 1.9,
+      "reasons": []
+    },
+    {
+      "case_id": "L-22",
+      "pass": true,
+      "latency_s": 1.97,
+      "reasons": []
+    },
+    {
+      "case_id": "L-23",
+      "pass": false,
+      "latency_s": 25.91,
+      "reasons": [
+        "urgency:high!=medium"
+      ]
+    },
+    {
+      "case_id": "L-24",
+      "pass": false,
+      "latency_s": 24.28,
+      "reasons": [
+        "category:collaboration!=printer"
+      ]
+    },
+    {
+      "case_id": "L-25",
+      "pass": true,
+      "latency_s": 25.74,
+      "reasons": []
+    }
+  ]
+}

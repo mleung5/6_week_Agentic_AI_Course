@@ -1,0 +1,23 @@
+[project]
+name = "agentic-ticket-triage-langgraph"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27",
+  "pydantic>=2.7",
+  #"mcp[cli]>=2.0.0",
+  "mcp[cli]>=1.9,<2",
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23",
+  "jsonschema>=4.20",
+  # --- LangGraph Ecosystem ---
+  "langgraph>=0.2.0",
+  "langchain-mcp-adapters>=0.1.0",
+  "langgraph-checkpoint-sqlite>=0.1.0",
+  "aiosqlite>=0.20.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent*", "app*", "eval*", "mcp_server*", "shared*"]
+exclude = ["data*", "docs*", "results*", "tests*", "ci*", "secrets*"]
