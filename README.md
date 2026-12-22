@@ -307,4 +307,4 @@ Qwen3-8b has a "thinking" mode that outputs `<think>` blocks.
 
 ## 7. License
 
-This project is for educational purposes as part of the Agentic AI Course. Feel free to fork and reproduce.
+This project is created by Michael Leung and is intended for educational purposes as part of the Agentic AI Course. Feel free to fork and reproduce.
